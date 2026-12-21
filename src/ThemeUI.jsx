@@ -64,9 +64,16 @@ export function PageStamp() {
   return (
     <div className="text-center mt-2">
       <LogoBadge size={34} className="mx-auto" />
-      <p className="font-display text-[10px] text-[#c2bba6] tracking-widest mt-2">
-        คณะวิทยาศาสตร์การกีฬา · มหาวิทยาลัยบูรพา
-      </p>
+      <CopyrightText className="mt-2 text-[10px] text-[#b3ac96]" />
+    </div>
+  );
+}
+
+export function CopyrightText({ className = "" }) {
+  return (
+    <div className={`font-display text-center leading-relaxed ${className}`}>
+      <p>Copyright © 2026 อาจารย์ ดร.สุภวุฒิ ภูมิรัตน. All rights reserved.</p>
+      <p>ระบบจองห้องปฏิบัติการ · สาขาวิชาการสื่อสารทางกีฬา คณะวิทยาศาสตร์การกีฬา มหาวิทยาลัยบูรพา</p>
     </div>
   );
 }

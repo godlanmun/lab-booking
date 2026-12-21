@@ -4,6 +4,7 @@ import { Loader2, ArrowRight } from "lucide-react";
 import { signIn, signUp, completeProfile, isStudentIdTaken, translateAuthError } from "./authApi";
 import { useAuth } from "./AuthContext";
 import buLogo from "./assets/burapha-logo.png";
+import { CopyrightText } from "./ThemeUI";
 
 /**
  * ลวดลายรัศมีเปล่งแสง ล้อกับตราสัญลักษณ์มหาวิทยาลัยบูรพา
@@ -283,9 +284,7 @@ export default function LoginPage() {
             {mode === "signin" ? "เข้าสู่ระบบ" : "สมัครสมาชิก"}
           </button>
 
-          <p className="text-center text-[11px] text-[#a7a294] mt-6 font-display tracking-wide">
-            คณะวิทยาศาสตร์การกีฬา · มหาวิทยาลัยบูรพา
-          </p>
+          <CopyrightText className="mt-6 text-[11px] text-[#a7a294]" />
         </div>
       </div>
     </div>
